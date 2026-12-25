@@ -2,7 +2,7 @@
 
 A case study in verifying an AI-built system: mutation testing, known-answer (oracle) evaluation and differential testing on real market data.
 
-**Read it:** https://marcusyusuf.github.io/engine-verification ([PDF](engine-verification.pdf))
+**Read it:** https://moeyusuf.github.io/engine-verification ([PDF](engine-verification.pdf))
 
 **Run the method yourself:** https://github.com/MarcusYusuf/mutation-harness-demo
 
