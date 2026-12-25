@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="Marcus Yusuf">
-<meta name="description" content="Case study by Marcus Yusuf: mutation testing, known-answer evaluation and differential testing used to verify an AI-built trading research engine.">
+<meta name="author" content="Moe Yusuf">
+<meta name="description" content="Case study by Moe Yusuf: mutation testing, known-answer evaluation and differential testing used to verify an AI-built trading research engine.">
 <meta property="og:title" content="Proving a Trading Research Engine">
 <meta property="og:description" content="531 planted faults, 99.4% caught, 9.2M real quotes re-read by a second route with 0 differences.">
 <meta property="og:type" content="article">
-<title>Proving a Trading Research Engine: Mutation Testing and Known-Answer Evaluation | Marcus Yusuf</title>
+<title>Proving a Trading Research Engine: Mutation Testing and Known-Answer Evaluation | Moe Yusuf</title>
 <style>
 @page { size: Letter; margin: 0.85in 0.9in 0.9in 0.9in;
   @bottom-center { content: counter(page); font: 8.5pt "Segoe UI", Arial, sans-serif; color: #6b7280; }
-  @top-right { content: "Proving a trading research engine \00B7  Marcus Yusuf"; font: 8pt "Segoe UI", Arial, sans-serif; color: #9ca3af; } }
+  @top-right { content: "Proving a trading research engine \00B7  Moe Yusuf"; font: 8pt "Segoe UI", Arial, sans-serif; color: #9ca3af; } }
 @page :first { @bottom-center { content: none; } @top-right { content: none; } }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -91,9 +91,9 @@ svg text { font-family: "Segoe UI", Arial, sans-serif; }
     <div class="eyebrow">Case study &middot; Software verification &middot; Supervising AI-built systems</div>
     <h1>Proving a Trading Research Engine</h1>
     <div class="sub">Mutation testing, known-answer (oracle) evaluation and differential testing on real market data, applied to a research engine for an options and stock trading system.</div>
-    <div class="by">Marcus Yusuf &middot; December 2026</div>
-    <div class="links"><a href="https://github.com/MarcusYusuf">GitHub profile</a> &middot; <a href="https://github.com/MarcusYusuf/mutation-harness-demo">Runnable demo of the method</a> &middot; <a href="engine-verification.pdf">Download as PDF</a></div>
-    <div class="auth"><strong>Authorship.</strong> Designed and directed by Marcus Yusuf; implemented by AI coding agents under his written rulings. He set the verification standards, the acceptance test fixed before building, and every ruling; the agents wrote the code, the checks and the planted faults. The figures in this edition were re-derived from program output, and the one claim without saved output is marked as such.</div>
+    <div class="by">Moe Yusuf &middot; December 2026</div>
+    <div class="links"><a href="https://github.com/moeyusuf">GitHub profile</a> &middot; <a href="https://github.com/moeyusuf/mutation-harness-demo">Runnable demo of the method</a> &middot; <a href="engine-verification.pdf">Download as PDF</a></div>
+    <div class="auth"><strong>Authorship.</strong> Designed and directed by Moe Yusuf; implemented by AI coding agents in Claude Code under his written rulings. He set the verification standards, the acceptance test fixed before building, and every ruling; the agents wrote the code, the checks and the planted faults. The figures in this edition were re-derived from program output, and the one claim without saved output is marked as such.</div>
     <div class="kpis" style="max-width:6.6in">
       <div class="kpi"><div class="v">531</div><div class="l">faults planted one at a time in the engine's decision core (11 files, 3,587 lines)</div></div>
       <div class="kpi"><div class="v">99.4%</div><div class="l">caught: 525 of 528, leaving out 3 negative controls planted to be missed</div></div>
